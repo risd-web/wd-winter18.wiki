@@ -4,24 +4,23 @@
 2. Style Ex. 1 with CSS
 
 ## Codecademy
-* For Monday, 1/8/2018
-1., 2.1, 2.2, 2.4, 2.5
+* For Monday, 1/8/2018: Complete 1., 2.1, 2.2, 2.4, 2.5
 
 1. [Learn HTML](https://www.codecademy.com/learn/learn-html)
 	* Introduction to HTML
 	* Common Elements
 
 2. [Learn CSS](https://www.codecademy.com/learn/learn-css)
-	2.1 Selectors and Visual Rules
+	* 2.1 Selectors and Visual Rules
 		* CSS Setup and Selectors
 		* CSS Visual Rules
-	2.2  The Box Model
+	* 2.2  The Box Model
 		* The Box Model
 		* Changing the Box Model
-	2.3 CSS Display and Positioning
-	2.4 Color
-	2.5 Typography
-	2.6 CSS Grid
+	* 2.3 CSS Display and Positioning
+	* 2.4 Color
+	* 2.5 Typography
+	* 2.6 CSS Grid
 		* CSS Grid Essentials
 		* Advanced CSS Grid
 
@@ -43,7 +42,5 @@ Post 2 questions for discussion on Slack by Sunday night.
 	* Chapter 2: Let’s Begin
 	* Chapter 5: The Time You Attended the E-mail Address Validation Meeting
 	* Chapter 6.5: And Now for Something Beautiful
-
-2. Olia Lialina, [A Vernacular Web](http://art.teleportacia.org/observation/vernacular/)
 
 
