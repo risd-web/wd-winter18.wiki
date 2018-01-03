@@ -4,7 +4,7 @@ Common errors to watch out for when troubleshooting
 * Are your HTML elements wrapped in open and close tags?
 * Are your HTML elements properly nested?
 * Do your attribute values have quotation marks around them?
-* Are your directory paths correct?
+* Are your directory paths correct? Check your links!
 
 ## CSS
 * Do you have opening and closing brackets?

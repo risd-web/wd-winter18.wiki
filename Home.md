@@ -1,29 +1,38 @@
 ## Exercises
-1. Semantically Markup text
+1. Semantically Markup Text: Seven Principles of Typographic Contrast
 
 2. Style Ex. 1 with CSS
 
 ## Codecademy
-* Learn HTML(https://www.codecademy.com/learn/learn-html)
+* For Monday, 1/8/2018
+1., 2.1, 2.2, 2.4, 2.5
+
+1. [Learn HTML](https://www.codecademy.com/learn/learn-html)
 	* Introduction to HTML
 	* Common Elements
 
-* Learn CSS(https://www.codecademy.com/learn/learn-css)
-	1. Selectors and Visual Rules
+2. [Learn CSS](https://www.codecademy.com/learn/learn-css)
+	2.1 Selectors and Visual Rules
 		* CSS Setup and Selectors
 		* CSS Visual Rules
-	2. The Box Model
+	2.2  The Box Model
 		* The Box Model
 		* Changing the Box Model
-	3. CSS Display and Positioning
-	4. Color
-	5. Typography
-	6. CSS Grid
+	2.3 CSS Display and Positioning
+	2.4 Color
+	2.5 Typography
+	2.6 CSS Grid
 		* CSS Grid Essentials
 		* Advanced CSS Grid
 
 ## Projects
-1. Project 1: Lyrics
+1. Project 1: Styling Lyrics
+* Pick a song with lyrics.
+* Combined with imagery, sketch out a design for this text.
+* Translate this sketch into HTML & CSS
+* Due Tuesday January 9.
+* Reference: [What Screens Want](https://www.frankchimero.com/writing/what-screens-want/)
+
 
 ## Readings
 Post 2 questions for discussion on Slack by Sunday night.
