@@ -26,12 +26,10 @@
 
 ## Projects
 1. Project 1: Styling Lyrics
-* Pick a song with lyrics.
+* Pick a song with lyrics or a poem.
 * Combined with imagery, sketch out a design for this text.
 * Translate this sketch into HTML & CSS
 * Due Tuesday January 9.
-* Reference: [What Screens Want](https://www.frankchimero.com/writing/what-screens-want/)
-
 
 ## Readings
 Post your response and question(s) for discussion on Slack by Sunday night.
