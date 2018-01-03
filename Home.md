@@ -34,7 +34,7 @@
 
 
 ## Readings
-Post 2 questions for discussion on Slack by Sunday night.
+Post your response and question(s) for discussion on Slack by Sunday night.
 
 1. Paul Ford, [What is Code?](https://www.bloomberg.com/graphics/2015-paul-ford-what-is-code/)
 	* Don’t worry about understanding the technical aspects or the code he mentions, but think about the implications on people and environments surrounding code. Full reading (while encouraged) is optional. Required sections are the following:
