@@ -1,10 +1,14 @@
 # Exercises
 
-## 1. Markup the Seven Principles of Typographic Contrast
-Semantically markup the text with HTML. The plain text is the folder 01_html.
+## 5. Joseph Müller-Brockmann part 1
+Create a web version of a Joseph Müller-Brockmann poster only using CSS
 
-## 2. Style Ex. 1 with CSS
-Using an external stylesheet, format your text from Exercise 1. Demo is in folder 03_css.
+## 4. Layout tutorials
+Review CSS layout properties with the following:
+
+* [Learn Layout](http://learnlayout.com/no-layout.html)
+* [Flexbox Froggy](http://flexboxfroggy.com/)
+* [CSS Grid](http://cssgridgarden.com/)
 
 ## 3. Codecademy HTML & CSS
 Complete parts 1., 2.1, 2.2, 2.4, 2.5 (skip 2.3, 2.6)
@@ -22,14 +26,11 @@ Complete parts 1., 2.1, 2.2, 2.4, 2.5 (skip 2.3, 2.6)
 	* 2.4 Color
 	* 2.5 Typography
 
-## 4. Layout tutorials
-Review CSS layout properties with the following:
+## 2. Style Ex. 1 with CSS
+Using an external stylesheet, format your text from Exercise 1. Demo is in folder 03_css.
 
-* [Learn Layout](http://learnlayout.com/no-layout.html)
-* [Flexbox Froggy](http://flexboxfroggy.com/)
-* [CSS Grid](http://cssgridgarden.com/)
+## 1. Markup the Seven Principles of Typographic Contrast
+Semantically markup the text with HTML. The plain text is the folder 01_html.
 
-## 5. Joseph Müller-Brockmann part 1
-Create a web version of a Joseph Müller-Brockmann poster only using CSS
 
 
