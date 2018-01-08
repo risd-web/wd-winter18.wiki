@@ -1,7 +1,7 @@
 # Exercises
 
 ## 5. New Yorker mockup
-Finish marking up the last section of the New York in code, and make it responsive.
+Finish marking up the last section we began in class of [the New Yorker article](https://www.newyorker.com/magazine/2017/09/04/the-fake-news-fallacy) in code, and make it responsive using media queries.
 
 ## 4. Layout tutorials
 Review CSS layout properties with the following:
