@@ -5,7 +5,6 @@ By enabling [Github Pages](https://pages.github.com/), we can have live pages fo
 2. Navigate to the file online and copy the path to your file (next to the "Branch: master" button at the top.) i.e. `wd-winter18/01_html/index.html`
 3. The beginning of your URL (your domain name) will be https://[yourusername].github.io.
 i.e. `https://risd-web.github.io`
-4. Paste the path to your domain name for the live URL to that file. (Make sure there are no spaces)
-i.e. `https://risd-web.github.io/wd-winter18/01_html/index.html`
+4. Paste the path you copied after your domain name for the live URL to that file. (Make sure there are no spaces) i.e. `https://risd-web.github.io/wd-winter18/01_html/index.html`
 If your file is named index.html, all you need is the path to the URL:
 i.e. `https://risd-web.github.io/wd-winter18/01_html/`
