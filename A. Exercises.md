@@ -1,7 +1,7 @@
 # Exercises
 
-## 5. Joseph Müller-Brockmann part 1
-Create a web version of a Joseph Müller-Brockmann poster only using CSS
+## 5. New Yorker mockup
+Finish marking up the last section of the New York in code, and make it responsive.
 
 ## 4. Layout tutorials
 Review CSS layout properties with the following:
