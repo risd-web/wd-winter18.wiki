@@ -1,25 +1,26 @@
 # Schedule
 
 ## Week 1
-### Day 1
-0. Intro and Setup
-1. Internet 101
-2. HTML
-3. CSS
-
-#### HW
-* Exercises 1–3
-* Begin Project 1
-* Reading 1
+### Day 1: HTML and CSS Basics
+> 0. Intro and Setup, 01. Internet 101, 02. HTML, 03. CSS
+* HW
+	* Exercises 1–3
+	* Begin Project 1
+	* Reading 1
 
 ## Week 2
-### Day 2
-4. Layouts and Positioning
-* Discuss Reading 1
+### Day 2: CSS Layouts & Responsive Design
+> 04. Layouts
+* Reading 1 Discussion
+* HW
+	* Exercises 4, 5
+	* Finish Project 1 and add live URL to the spreadsheet. [Section 1](https://docs.google.com/spreadsheets/d/12b5ezXzkTohU_DHxKVkWBehjfLBlcrV_35gJg73ihX8/edit#gid=1983272191) | [Section 2](https://docs.google.com/spreadsheets/d/12b5ezXzkTohU_DHxKVkWBehjfLBlcrV_35gJg73ihX8/edit#gid=0)
+	* A guide on your [Live URL](https://github.com/risd-web/wd-winter18/wiki/URLs) is on the wiki
 
-#### HW
-* Exercises 4, 5
-* Finish Project 1 and add live URL to the spreadsheet.
-
-### Day 3
-5. CSS & Images
+### Day 3: CSS Shapes, Transitions, and Animations
+> 05. CSS & Images, 06. Change & Motion
+* Project 1 Crit
+* HW
+	* Exercise 6
+	* Begin Project 2
+	* Reading 2
