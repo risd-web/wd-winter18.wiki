@@ -1,5 +1,8 @@
 # Exercises
 
+## 6. Joseph Müller-Brockmann
+Recreate a Joseph Müller-Brockmann poster using just CSS. Then add transitions and animations that seem appropriate for your forms.
+
 ## 5. New Yorker mockup
 Finish marking up the last section we began in class of [the New Yorker article](https://www.newyorker.com/magazine/2017/09/04/the-fake-news-fallacy) in code, and make it responsive using media queries.
 
