@@ -83,6 +83,7 @@ git init
 ```
 into your terminal. This will set up a git repository inside of your root project directory. It is important to set up the git repository only inside of the root directory otherwise it wont keep track of all of your files. The git repository is hidden inside of your finder widow, so you will need to use the command `ls -a` to be able to see it. The git repository will appear as a .git directory. Do not change any of the files inside of the .git directory.
 
+#### Committing Versions of your Code to Your Git Repository
 A git repository is now set up in your root project folder. Any changes you make to files or directories inside of your project folder will be tracked by git. You can now begin working on your project. As you work on your project you will need to save significant changes to your work to git, like creating a header, adding images, changing a font or background color. Any working changes that alter the look or functionality of your project. In git, this is called making commits to the repository — you are saving snapshots of your project to the git repository that you can later refer back to. Anytime you are ready to make a commit to your repository follow this process:
 1. _**Save Files**_ - Hit save on any project files to which you made changes.
 2. _**Check Git Status**_ - First you want to see what changes if any have been made. You can ask git what changes inside of your root project directory have been made by typing the command:
@@ -114,4 +115,5 @@ You can use the response from `git status` as a reference for the names of each 
 ```BASH
 git commit -m "Message"
 ```
-The commit message should be written in parenthesis, and best practice is to have the commit message be written in present tense such as "Add Hero Image to Homepage" or "Change background color to black".
+The commit message should be written in parenthesis, and best practice is to have the commit message be written in present tense such as "Add Hero Image to Homepage" or "Change background color to black". Once you commit the changed files, git will respond with a message that tells you the SHA for the commit, the message, and how many files changed, along with the number of insertions and deletions in code that were made between this commit and the last one.
+5. _**Make More Changes and Repeat**_ - That's all there is to it! You just saved a version of your code to your repository. You can now make more changes, and repeat the steps of adding and committing those changes to the repository.
