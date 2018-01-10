@@ -74,7 +74,9 @@ rm <nameOfFile>
 To delete an entire folder you will need to use the command `rm -r <folderName>`
 
 ## GIT Version Control
-Git version control allows you to save versions of your coding projects on your local computer. Just like with a document you're working on in illustrator or Microsoft Office, you should save your work often. With Git version control, not only will you save your work, but you will keep a record of the changes you have made. To set up git version control for a project follow this process:
+Git version control allows you to save versions of your coding projects on your local computer. Just like with a document you're working on in illustrator or Microsoft Office, you should save your work often. With Git version control, not only will you save your work, but you will keep a record of the changes you have made.
+#### Set Up
+To set up git version control for a project follow this process:
 
 1. _**Navigate to/Create Project Directory**_ - In your terminal, navigate to the root directory (the folder containing all of your project files and folder) of your project. If you're starting a new project and have not created a folder yet for your project, you can create one with the command `mkdir <folderName>`. OR you can create a root project folder AND initialize a git repo (step 2) by typing the command `git init <folderName>`. This tells the computer to create a folder with the name you gave it and initialize a git repository inside of it. If you set up your root project folder and initialized a git repository by using `git init <folderName>` then you can skip step 2.
 2. _**Initialize Git Repository**_ - Initialize a git repository by entering the command
@@ -116,4 +118,26 @@ You can use the response from `git status` as a reference for the names of each 
 git commit -m "Message"
 ```
 The commit message should be written in parenthesis, and best practice is to have the commit message be written in present tense such as "Add Hero Image to Homepage" or "Change background color to black". Once you commit the changed files, git will respond with a message that tells you the SHA for the commit, the message, and how many files changed, along with the number of insertions and deletions in code that were made between this commit and the last one.
-5. _**Make More Changes and Repeat**_ - That's all there is to it! You just saved a version of your code to your repository. You can now make more changes, and repeat the steps of adding and committing those changes to the repository.
+5. _**Push to Remote Repository**_ - If you have a remote github repository established, you can now push the commit you made to your local repository to the remote repository with the command:
+```BASH
+git push origin master
+```
+This will only work if you already connected your remote repository. If you have not, go through the instructions in the next section to set up a remote repository and connect it.
+6. _**Make More Changes and Repeat**_ - That's all there is to it! You just saved a version of your code to your repository. You can now make more changes, and repeat the steps of adding and committing those changes to the repository.
+
+
+## Remote Version Control with GitHub
+The git version control process commits versions of your code to a git repository on your computer. If you want to make your code and git repository available to other computers, you will need to establish a connection to a remote repository on hosted on the web, and sync your local repository to the remote repository. The remote repository we are using in class is appropriately name github. The following steps will show you how to set up a connection to your github account and push your local commits to a remote repository using your command terminal.
+#### Set Up
+1. _**Create New GitHub Repository**_ - Got to github.com and sign into your account. In the nav bar in the top right corner you will see a plus sign with a dropdown menu arrow next to it. Click on the dropdown and select the "New repository" option. This will begin the process for creating a remote repository.
+2. _**Fill In Information**_ - Selecting "New repository" will bring you to a page where you can set up your github repo. All you need to do on this page is name your repository. Check to make sure your repository is set to public, and that "Initialize this repository with a README" is NOT selected. You also do not need to add a .gitignore file or a license, so both of those options can be left on the default setting of "None". Click the button "Create repository," and there you have it! You've now created a remote repository on github. All you have left to do is establish a connection between your local repository and the remote repository you just created.
+3. _**Connect Local and Remote Repositories**_ - Once you select "Create repository" github will bring you to page of instructions on how to push your local repository up to the remote repository you just created. You will see a url that github generated as an address for your remote repository. Copy that url for use in your terminal. Go to your terminal and navigate into your root project folder containing your local git repository. Once in the root folder type the command:
+```BASH
+git remote add origin <urlOfRemoteGitRepository>
+```
+This adds a remote git repository to the url you provided with the name "origin". You could actually name your remote repository anything you wanted by swapping out the word origin with the name your prefer, but it is common practice to just use the name "origin".
+4. _**Push Local Repository to Remote Repository**_ - Now that you've established a connection to your remote repository, you can push all of your code and commit history to that remote repo with the command:
+```BASH
+git push -u origin master
+```
+This line of code pushes your code and commit history in your local repository to origin. The modifier `-u` tells git to remember to push to this remote repository in the future. You only need to run the commands in steps 3 and 4 once when setting up the connection between your remote and local repositories. After that you can push your code and commit history with the just one command `git push origin master`.
