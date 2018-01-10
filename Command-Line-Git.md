@@ -72,3 +72,46 @@ _**rm**_ - Remove. This command can be used to delete a file or folder.
 rm <nameOfFile>
 ```
 To delete an entire folder you will need to use the command `rm -r <folderName>`
+
+## GIT Version Control
+Git version control allows you to save versions of your coding projects on your local computer. Just like with a document you're working on in illustrator or Microsoft Office, you should save your work often. With Git version control, not only will you save your work, but you will keep a record of the changes you have made. To set up git version control for a project follow this process:
+
+1. _**Navigate to/Create Project Directory**_ - In your terminal, navigate to the root directory (the folder containing all of your project files and folder) of your project. If you're starting a new project and have not created a folder yet for your project, you can create one with the command `mkdir <folderName>`. OR you can create a root project folder AND initialize a git repo (step 2) by typing the command `git init <folderName>`. This tells the computer to create a folder with the name you gave it and initialize a git repository inside of it. If you set up your root project folder and initialized a git repository by using `git init <folderName>` then you can skip step 2.
+2. _**Initialize Git Repository**_ - Initialize a git repository by entering the command
+```BASH
+git init
+```
+into your terminal. This will set up a git repository inside of your root project directory. It is important to set up the git repository only inside of the root directory otherwise it wont keep track of all of your files. The git repository is hidden inside of your finder widow, so you will need to use the command `ls -a` to be able to see it. The git repository will appear as a .git directory. Do not change any of the files inside of the .git directory.
+
+A git repository is now set up in your root project folder. Any changes you make to files or directories inside of your project folder will be tracked by git. You can now begin working on your project. As you work on your project you will need to save significant changes to your work to git, like creating a header, adding images, changing a font or background color. Any working changes that alter the look or functionality of your project. In git, this is called making commits to the repository — you are saving snapshots of your project to the git repository that you can later refer back to. Anytime you are ready to make a commit to your repository follow this process:
+1. _**Save Files**_ - Hit save on any project files to which you made changes.
+2. _**Check Git Status**_ - First you want to see what changes if any have been made. You can ask git what changes inside of your root project directory have been made by typing the command:
+```BASH
+git status
+```
+Git will give you a response. If git doesn't see any changes made to the folder since the last commit that was made, you will receive the response:
+```BASH
+$ git status
+On branch master
+Your branch is up-to-date with 'origin/master'.
+nothing to commit, working tree clean
+```
+Git is telling you that your working directory (in the git sense) is in line with the last commit you made. If there are some changes that haven't been been committed yet, you'll get a response that lists all of the modified files and directories that need to be staged for a commit:
+```BASH
+Changes not staged for commit:
+(use "git add <file>..." to update what will be committed)
+(use "git checkout -- <file>..." to discard changes in working directory)
+modified:   <fileName>
+no changes added to commit (use "git add" and/or "git commit -a")
+```
+In the response, git is telling you which files need to be staged for a commit and the command you need to run to do it.
+3. _**Stage Modified Files for Commit**_ - In order to create a commit, you need to add the files you want to commit to the "staging area". This tells git which modified files you want git to track as part of the commit. You can do this with the command:
+```BASH
+git add <nameOfFile1> <nameOfFile2>
+```
+You can use the response from `git status` as a reference for the names of each modified file that needs to be staged for a commit. If there are a number of files that need to be staged for commit, instead of typing out each name, you can inlude them all with the command `git add -A`. This tells git to stage all of the modified files in the working directory. You can then run `git status` again to be check that all of the files you wanted were moved from the working directory to the staging area.
+4. _**Commit Modified Files to Repo**_ - Now that you have the modified files staged for commit, all that's left is to commit them to the repository and leave a note about what changes were made. You can do this with the command:
+```BASH
+git commit -m "Message"
+```
+The commit message should be written in parenthesis, and best practice is to have the commit message be written in present tense such as "Add Hero Image to Homepage" or "Change background color to black".
