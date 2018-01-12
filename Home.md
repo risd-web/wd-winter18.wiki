@@ -21,6 +21,6 @@
 > 05. CSS & Images, 06. Change & Motion
 * Project 1 Crit
 * HW
-	* Exercise 6
+	* Exercise 6. Begin exercises 7,8,9 (all due in two weeks.)
 	* Begin Project 2
 	* Reading 2
