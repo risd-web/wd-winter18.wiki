@@ -24,3 +24,17 @@
 	* Exercise 6. Begin exercises 7,8,9 (all due in two weeks.)
 	* Begin Project 2
 	* Reading 2
+
+
+## Week 3
+### Day 4: jQuery
+> 07. jQuery, Sites review
+* Reading 2 Discussion
+* Review Exercise 6 poster
+* HW
+	* Continue exercises 7,8,9
+	* Finish Project 2 and add live URL to the spreadsheet.
+
+### Day 5: JavaScript
+> 08. JavaScript
+* Project 2 Crit
