@@ -38,3 +38,8 @@
 ### Day 5: JavaScript
 > 08. JavaScript
 * Project 2 Crit
+* HW
+	* Finish exercises 7,8,9
+	* Begin Project 3
+	* Reading 3
+

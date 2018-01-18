@@ -1,6 +1,9 @@
 # Readings
 Post your response and question(s) for discussion on Slack by Sunday night.
 
+## 3. Metahaven, [Captives of the Cloud Part 1](http://www.e-flux.com/journal/37/61232/captives-of-the-cloud-part-i/) & Samuel Earle, [Capitalism vs. Privacy](https://www.jacobinmag.com/2017/04/google-facebook-informational-capitalism/)
+> What is at stake with our current infrastructure of the internet? What does are the implications when our privacy is at risk?
+
 ## 2. Olia Lialina, [Vernacular Web 1](http://art.teleportacia.org/observation/vernacular/) & Alexander R. Galloway, [Jodi's Infrastructure](http://www.e-flux.com/journal/74/59810/jodi-s-infrastructure/)
 > (Note: the Vernacular Web is a multi-page article) We'll talk more this week about what it means to design for the web. What does its aesthetics convey? Also, think about your existing work. Whether or not your practice is in a digital medium, how does your work stand in relation to it?
 
