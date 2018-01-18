@@ -1,11 +1,12 @@
 # Projects 
 
-## Project 3: A record
+## Project 3: A Record
 >Choose a span of time to represent as a multi-page website. This might be your personal history (every year of your life), your activities over a 7 day week, or a 24-hour period. 
 * Gather data and contents (imagery, etc.) Consider different forms of media.
-* Determine a navigational system suitable for your framework: is it linear or modular?
-* What is the website about? How do you express the passage or experience of time?
+* Determine a navigational system suitable for your framework: is it linear or modular? How do you build a sequence?
+* How do you express the passage or experience of time? What is the website about?
 * Pay close attention to the user experience. What information orients / disorients?
+* Incorporate at least one interactive element using jQuery / JavaScript.
 * Due **Tuesday January 23**
 
 ## Project 2: (De)design Systems
