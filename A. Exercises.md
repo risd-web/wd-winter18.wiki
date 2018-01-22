@@ -1,10 +1,7 @@
 # Exercises
 
-## 12. Experiment with a library
+## 11. Experiment with a library
 * Select a library, such as p5.js, and modify an example
-
-## 11. Prototype a mini-game
-* Based off of your understanding of JavaScript, create a simple game that plays with user interactivity
 
 ## 10. Responsive menu
 * Using your knowledge of media queries and jQuery, create a responsive navigation menu that displays its full contents on desktop but hides components on mobile, only displaying upon clicking
