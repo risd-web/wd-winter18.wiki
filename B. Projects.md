@@ -7,39 +7,39 @@
 * Every Project and Exercise should be in their own respective folder. For online exercises, simply include a screenshot image in the folder. Include any process images (sketches, etc.) in a process folder, but please do not include raw psd files. Below is a sample folder structure:
 
 ```
-repository-name
+repository-name(root)
 ├── index.html
 ├── style.css
 ├── script.js
 │
 ├── projects
 │   ├── project1
-│	│		├── index.html
-│	│		├── style.css
-│   │ 		└── images
-│	│				├── img1.jpg
-│	│				├── img2.jpg
-│	│				└── img3.jpg
+│   │    ├── index.html
+│   │    ├── style.css
+│   │    └── images
+│   │           ├── img1.jpg
+│   │           ├── img2.jpg
+│   │           └── img3.jpg
 │   ├──project2
-│	│		├── index.html
-│	│		└── style.css
-│	.
-│	.
-│	.
+│   │    ├── index.html
+│   │    └── style.css
+│   .
+│   .
+│   .
 ├── exercises
 │   ├── exercise1
-│	│		├── index.html
-│	│
+│   │    ├── index.html
+│   │
 │   ├──exercise2
-│	│		├── index.html
-│	│		└── style.css
-│	.
-│	.
-│	.
+│   │    ├── index.html
+│   │    └── style.css
+│   .
+│   .
+│   .
 └── process
-	.
-	.
-	.
+    .
+    .
+    .
 ```
 
 
