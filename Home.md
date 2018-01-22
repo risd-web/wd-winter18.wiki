@@ -43,3 +43,11 @@
 	* Begin Project 3
 	* Reading 3
 
+## Week 4
+### Day 5: Website Planning, Tools & Libraries
+> 09. Introduce JS libraries, 10. Website Planning, 
+* Reading 3 Discussion
+* Review JS exercises
+* HW
+	* Begin exercises 10, 11, 12
+	* Finish Project 3 and add live URL to the spreadsheet.
