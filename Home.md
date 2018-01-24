@@ -33,7 +33,7 @@
 * Review Exercise 6 poster
 * HW
 	* Continue exercises 7,8,9
-	* Finish Project 2 and add live URL to the spreadsheet.
+	* Finish Project 2
 
 ### Day 5: JavaScript
 > 08. JavaScript
@@ -44,10 +44,19 @@
 	* Reading 3
 
 ## Week 4
-### Day 5: Website Planning, Tools & Libraries
-> 09. Introduce JS libraries, 10. Website Planning, 
+### Day 6: Website Planning, Tools & Libraries
+> 09. JS libraries, 10. Website Planning, 
 * Reading 3 Discussion
 * Review JS exercises
 * HW
 	* Begin exercises 10, 11, 12
-	* Finish Project 3 and add live URL to the spreadsheet.
+	* Finish Project 3
+
+### Day 7: Design Principles
+> 11. Design Principles
+* Crit Project 3
+* HW
+	* Finish exercises 10, 11, 12
+	* Reading 4
+	* Begin work on final project and compilation
+
