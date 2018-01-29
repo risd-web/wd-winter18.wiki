@@ -4,7 +4,7 @@
 * Compile all of your work into a single website. These should all be linked from an index.html file living at your repository root.
 * Be sure to organize your files into appropriate folders (avoid spaces and capitals)
 * Be consistent in your naming
-* Every Project and Exercise should be in their own respective folder. For online exercises, simply include a screenshot image in the folder. Include any process images (sketches, etc.) in a process folder, but please do not include raw psd files. Below is a sample folder structure:
+* Every Project and Exercise should be in their own respective folder. For online exercises, simply include a screenshot image in the folder. Include any process images (sketches, etc.) in a process folder, but please do not include raw psd files. For section 2, be sure to include a link to your in-class presentation as well. Below is a sample folder structure:
 
 ```
 repository-name(root)
@@ -33,6 +33,10 @@ repository-name(root)
 │   ├──exercise2
 │   │    ├── index.html
 │   │    └── style.css
+│   .
+│   .
+│   .
+├── presentation
 │   .
 │   .
 │   .
