@@ -60,3 +60,30 @@
 	* Reading 4
 	* Begin work on final project and compilation
 
+## Week 5
+### Day 8: Individual Meetings
+* Bring prototypes of your Final Project
+
+### Day 9: APIs
+> 09. APIs and JSON
+* Reading 4 Discussion
+* HW
+	* Produce a working prototype for the final to review on Wednesday
+
+### Day 10: JS+
+> 12. JS Objects and Classes
+* Review final project (small crits)
+* Work session
+* HW
+	* Finish final project for Monday
+	* Finish compilation of all projects
+
+## Week 6
+### Day 11: Refinement
+> 13. Launching a website
+* Refine final project
+
+### Day 12: Final crit
+* Critique as group
+
+
