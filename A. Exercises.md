@@ -1,5 +1,30 @@
 # Exercises
 
+## 11. Experiment with a library
+* Select a library, such as p5.js, and modify an example
+
+## 10. Responsive menu
+* Using your knowledge of media queries and jQuery, create a responsive navigation menu that displays its full contents on desktop but hides components on mobile, only displaying upon clicking
+
+## 9. Codecademy JS
+Complete 1–6 of [Introduction to Javascript](https://www.codecademy.com/learn/introduction-to-javascript)
+1. Introduction
+2. Control Flow
+3. Functions
+4. Scope
+5. Arrays
+6. Loops
+
+## 8. Eloquent JavaScript
+Read through the beginning of [Eloquent Javascript](http://eloquentjavascript.net/) and complete the exercises at the end of Chapter 2.
+
+0. Introduction
+1. Values, Types, and Operators
+2. Program Structure
+
+## 7. Codecademy jQuery
+Complete the full [jQuery track](https://www.codecademy.com/en/tracks/jquery)
+
 ## 6. Joseph Müller-Brockmann
 Recreate a Joseph Müller-Brockmann poster using just CSS. Then add transitions and animations that seem appropriate for your forms.
 
